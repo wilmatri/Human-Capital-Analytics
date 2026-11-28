@@ -1,0 +1,18 @@
+department,performance_score,n,percentage
+Admin Offices,Fully Meets,9,100
+Executive Office,Fully Meets,1,100
+IT/IS,Fully Meets,42,84
+IT/IS,Exceeds,6,12
+IT/IS,Needs Improvement,1,2
+IT/IS,PIP,1,2
+Production,Fully Meets,159,76.07655502392345
+Production,Exceeds,27,12.918660287081341
+Production,Needs Improvement,15,7.177033492822966
+Production,PIP,8,3.827751196172249
+Sales,Fully Meets,24,77.41935483870968
+Sales,PIP,4,12.903225806451612
+Sales,Exceeds,2,6.451612903225806
+Sales,Needs Improvement,1,3.225806451612903
+Software Engineering,Fully Meets,8,72.72727272727273
+Software Engineering,Exceeds,2,18.181818181818183
+Software Engineering,Needs Improvement,1,9.090909090909092

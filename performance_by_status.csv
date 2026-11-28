@@ -1,0 +1,9 @@
+employee_status,performance_score,total_employees
+Active,Exceeds,29
+Active,Fully Meets,162
+Active,Needs Improvement,8
+Active,PIP,8
+Terminated,Exceeds,8
+Terminated,Fully Meets,81
+Terminated,Needs Improvement,10
+Terminated,PIP,5

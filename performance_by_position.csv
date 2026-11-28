@@ -1,0 +1,48 @@
+position,performance_score,n,percentage
+Accountant I,Fully Meets,3,100
+Administrative Assistant,Fully Meets,3,100
+Area Sales Manager,Fully Meets,21,77.77777777777779
+Area Sales Manager,PIP,4,14.814814814814813
+Area Sales Manager,Exceeds,2,7.4074074074074066
+BI Developer,Fully Meets,4,100
+BI Director,Fully Meets,1,100
+CIO,Exceeds,1,100
+Data Analyst,Fully Meets,6,75
+Data Analyst,Exceeds,2,25
+Data Architect,Fully Meets,1,100
+Database Administrator,Fully Meets,5,100
+Director of Operations,Exceeds,1,100
+Director of Sales,Fully Meets,1,100
+Enterprise Architect,Fully Meets,1,100
+IT Director,Exceeds,1,100
+IT Manager - DB,Fully Meets,2,100
+IT Manager - Infra,Needs Improvement,1,100
+IT Manager - Support,Exceeds,1,100
+IT Support,Fully Meets,7,87.5
+IT Support,Exceeds,1,12.5
+Network Engineer,Fully Meets,4,80
+Network Engineer,PIP,1,20
+President & CEO,Fully Meets,1,100
+Principal Data Architect,Fully Meets,1,100
+Production Manager,Fully Meets,10,71.42857142857143
+Production Manager,Exceeds,2,14.285714285714285
+Production Manager,Needs Improvement,2,14.285714285714285
+Production Technician I,Fully Meets,105,76.64233576642336
+Production Technician I,Exceeds,16,11.678832116788321
+Production Technician I,Needs Improvement,11,8.02919708029197
+Production Technician I,PIP,5,3.64963503649635
+Production Technician II,Fully Meets,44,77.19298245614034
+Production Technician II,Exceeds,8,14.035087719298245
+Production Technician II,PIP,3,5.263157894736842
+Production Technician II,Needs Improvement,2,3.508771929824561
+Sales Manager,Fully Meets,2,66.66666666666666
+Sales Manager,Needs Improvement,1,33.33333333333333
+Senior BI Developer,Fully Meets,3,100
+Shared Services Manager,Fully Meets,1,100
+Software Engineer,Fully Meets,7,70
+Software Engineer,Exceeds,2,20
+Software Engineer,Needs Improvement,1,10
+Software Engineering Manager,Fully Meets,1,100
+Sr. Accountant,Fully Meets,2,100
+Sr. DBA,Fully Meets,2,100
+Sr. Network Engineer,Fully Meets,5,100

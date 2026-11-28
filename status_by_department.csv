@@ -1,0 +1,12 @@
+department,employee_status,n,percentage
+Admin Offices,Active,7,77.77777777777779
+Admin Offices,Terminated,2,22.22222222222222
+Executive Office,Active,1,100
+IT/IS,Active,40,80
+IT/IS,Terminated,10,20
+Production,Active,126,60.28708133971292
+Production,Terminated,83,39.71291866028708
+Sales,Active,26,83.87096774193549
+Sales,Terminated,5,16.129032258064516
+Software Engineering,Active,7,63.63636363636363
+Software Engineering,Terminated,4,36.36363636363637
